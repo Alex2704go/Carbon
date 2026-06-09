@@ -1,0 +1,32 @@
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+.venv/
+venv/
+env/
+*.csv.gz
+*.log
+.DS_Store
+.idea/
+.vscode/
+*.bib
+.ipynb_checkpoints/
+.coverage
+htmlcov/
+dist/
+build/
+*.whl
+
+
+# COMPAS-4 data (download from gitlab.com/porannegroup/compas)
+# wget https://gitlab.com/porannegroup/compas/-/raw/main/COMPAS-4/BNPBH_csvs/COMPAS-4D_new.csv
+data/COMPAS-4D_new.csv
+
+# DFT outputs (generated after running calculations)
+dft_inputs/orca/output/
+dft_inputs/gaussian/output/
+*.log
+*.out
+*.chk
+*.fchk

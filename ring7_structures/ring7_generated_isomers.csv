@@ -1,0 +1,6 @@
+name,smi,nrings,nC,nB,nN,nDR,nSP,nLL,B_pos,N_pos,transport,E_ads_CO2_kcal,capture_eff,overall_eff,dominant_path,frac_formate,frac_methane,frac_formic,yield_methanol,yield_methane,yield_formic,dft_score,structure_image
+7r_A_ext1_nDR1_nSP0,[BH]1ccc2c([NH]1)c1ccccc1c1c2c2ccccc2c3ccccc3c3ccccc13,7,30,1,1,1,6,9,Bo,No,0.198,-45,0.3819,0.1062,Methane,0.0,1.0,0.0,0.0,0.198,0.0,1.0,7r_A_ext1_nDR1_nSP0.png
+7r_B_ext1_nDR1_nSP0,[BH]1ccc2c([NH]1)c1ccccc1c1c2c2ccccc2c3ccccc3c2ccccc12,7,30,1,1,1,6,9,Bo,No,0.198,-45,0.3819,0.1062,Methane,0.0,1.0,0.0,0.0,0.198,0.0,1.0,7r_B_ext1_nDR1_nSP0.png
+7r_C_ext2_nDR1_nSP0,c1[BH]c2c([NH]1)c1ccccc1c1c2c2ccccc2c3ccccc3c3ccccc13,7,29,1,1,1,6,9,Bo,No,0.198,-45,0.3819,0.1062,Methane,0.0,1.0,0.0,0.0,0.198,0.0,1.0,7r_C_ext2_nDR1_nSP0.png
+7r_D_nDR1_nSP0,[BH]1ccc2c([NH]1)c1ccccc1c1c2c2ccccc2c3ccccc3c4ccccc4c4ccccc14,8,36,1,1,1,6,10,Bo,No,0.198,-45,0.3819,0.1062,Methane,0.0,1.0,0.0,0.0,0.198,0.0,1.0,7r_D_nDR1_nSP0.png
+7r_F_nDR4_nSP6,[BH]1c2c([NH]1)c1ccccc1c1c2c2ccccc2c3ccccc3c3ccccc13,7,28,1,1,1,6,9,Bo,No,0.198,-45,0.3819,0.1062,Methane,0.0,1.0,0.0,0.0,0.198,0.0,1.0,7r_F_nDR4_nSP6.png

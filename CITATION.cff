@@ -1,0 +1,26 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+type: software
+title: "BN-PAH CO2 Pipeline: Molecular Graph Descriptors for CO2 Capture, Transport, and Routing"
+version: "0.38"
+date-released: "2026-06-09"
+authors:
+  - name: "BN-PAH Pipeline Authors"
+    affiliation: "Arena.ai Agent Mode"
+repository-code: "https://github.com/YOUR_USERNAME/bnpah_co2_pipeline"
+license: MIT
+keywords:
+  - co2-capture
+  - bn-pah
+  - molecular-descriptors
+  - graph-theory
+  - transport
+  - dft
+  - heterocyclic-chemistry
+abstract: >-
+  Full pipeline from molecular SMILES to CO2 binding, transport,
+  and product yield prediction for 23,856 BN-PAH molecules.
+  Integrates COMPAS-4 descriptors (nDR, nSP, nLL, B/N position),
+  betweenness centrality transport metrics, and CO2 routing logic.
+  Includes 7-diatomic reference map, G11/G12 transport constraints,
+  Fe/NbSe2 chain parity connection, and plant photosynthesis analogy.

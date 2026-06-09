@@ -1,0 +1,4 @@
+! PBE0 def2-TZVP EnFreq Opt RI Def2/J D4
+%maxcore 4000
+%pal nprocs 16 end
+* xyzfile 0 1 structures/PAH26BN_0001_B1N1_mol.xyz

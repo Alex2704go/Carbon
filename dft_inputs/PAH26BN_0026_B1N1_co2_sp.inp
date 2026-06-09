@@ -1,0 +1,5 @@
+! PBE0 def2-TZVP SP RI Def2/J D4
+! CO2 adsorption energy calculation, E_ads_pred=-55.5 kcal/mol
+%maxcore 4000
+%pal nprocs 16 end
+* xyzfile 0 1 structures/PAH26BN_0026_B1N1_co2_ads.xyz

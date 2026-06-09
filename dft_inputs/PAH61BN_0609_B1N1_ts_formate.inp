@@ -1,0 +1,5 @@
+! PBE0 def2-TZVP Opt TS NumFreq RI Def2/J D4
+! Predicted barrier: 25.3 kcal/mol (formate path)
+%maxcore 4000
+%pal nprocs 16 end
+* xyzfile 0 1 structures/PAH61BN_0609_B1N1_mol.xyz
